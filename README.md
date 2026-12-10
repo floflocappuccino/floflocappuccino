@@ -1,6 +1,6 @@
 ## Hi, I'm Florentin 👋
 
-Engineering student interested in combining **software and finance** meet. 
+Engineering student interested in combining **software and finance**. 
 
 - 🎓 **BEng Global Business Engineering (software)** at VIA University College, Denmark
 - 🌍 French · English · Danish
