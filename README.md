@@ -10,7 +10,7 @@ Engineering student working where **software, finance and customers** meet. I li
 | Project                                      | What it does | Stack                                                              | Status      |
 | -------------------------------------------- | ------------ | ------------------------------------------------------------------ | ----------- |
 | **Corporate insolvency early warning** |              | Airflow · MinIO · dbt · DuckDB · scikit-learn · Elasticsearch | In progress |
-|                                              |              |                                                                    |             |
+
 
 ### 🧰 Toolbox
 
