@@ -1,6 +1,6 @@
 ## Hi, I'm Florentin 👋
 
-Engineering student working where **software, finance and customers** meet. I like taking a messy business problem, talking to the people who have it, and turning it into a tool that works.
+Engineering student interested in combining **software and finance** meet. 
 
 - 🎓 **BEng Global Business Engineering (software)** at VIA University College, Denmark
 - 🌍 French · English · Danish
